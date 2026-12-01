@@ -1,0 +1,29 @@
+
+> insteva-backend@1.0.0 dev
+> nodemon src/server.js
+
+[33m[nodemon] 3.1.14[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[32m[nodemon] starting `node src/server.js`[39m
+◇ injected env (6) from .env
+PostgreSQL connection established.
+
+====================================
+       INSTЕVA BACKEND READY
+====================================
+Environment: development
+Server: http://localhost:5000
+Health: http://localhost:5000/api/health
+Database: Connected
+====================================
+
+[0mGET /api/health [32m200[0m 11.322 ms - 171[0m
+[0mGET /api/students [33m401[0m 2.470 ms - 60[0m
+[0mGET /api/attendance?date=2026-11-29 [33m401[0m 1.296 ms - 60[0m
+[0mGET /api/fees [33m401[0m 1.009 ms - 60[0m
+[0mGET /api/teachers [33m401[0m 1.074 ms - 60[0m
+[0mGET /api/reports/overview?from=2026-10-30&to=2026-11-29 [33m401[0m 1.296 ms - 60[0m
+[0mGET /api/health [32m200[0m 165.300 ms - 171[0m
+[0mGET /api/health [32m200[0m 5.684 ms - 171[0m

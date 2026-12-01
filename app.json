@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "Insteva",
+    "slug": "insteva",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "insteva",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.insteva.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#09090F",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.insteva.app",
+      "versionCode": 1
+    },
+    "web": {
+      "output": "single",
+      "favicon": "./assets/images/favicon.png",
+      "name": "Insteva",
+      "shortName": "Insteva"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 320,
+          "resizeMode": "contain",
+          "backgroundColor": "#09090F",
+          "dark": {
+            "backgroundColor": "#09090F",
+            "image": "./assets/images/splash-icon.png"
+          }
+        }
+      ],
+      "expo-image",
+      "expo-secure-store"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "description": "Smarter Institutions. Better Experiences."
+  }
+}
