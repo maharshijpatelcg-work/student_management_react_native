@@ -1,27 +1,34 @@
-# 💜 INSTЕVA — Smart Institute Management Platform
+# 💜 INSTЕVA
+
+### SMARTER INSTITUTIONS. BETTER EXPERIENCES.
 
 \<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=850&lines=Smarter+Institutions.+Better+Experiences.;A+Unified+Institute+Management+Platform;Built+with+React+Native+%7C+Expo+%7C+Node.js;Engineered+for+Modern+Education](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=23\&duration=2800\&pause=900\&color=A78BFA\&center=true\&vCenter=true\&width=850\&lines=Smarter+Institutions.+Better+Experiences.;A+Unified+Institute+Management+Platform;Built+with+React+Native+%7C+Expo+%7C+Node.js;Engineered+for+Modern+Education)." alt="Animated Insteva typing header" />
+&#x20; \<b>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\</b>
+&#x20; \<br/>
+&#x20; \<b> A MODERN INSTITUTE MANAGEMENT PLATFORM \</b>
+&#x20; \<br/>
+&#x20; \<b>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\</b>
 \</p>
 
 \<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/PROJECT-ACTIVE_DEVELOPMENT-8B5CF6?style=for-the-badge&labelColor=09090F](https://img.shields.io/badge/PROJECT-ACTIVE_DEVELOPMENT-8B5CF6?style=for-the-badge\&labelColor=09090F)" />
-&#x20; \<img src="[https://img.shields.io/badge/PLATFORM-ANDROID-22C55E?style=for-the-badge&labelColor=09090F](https://img.shields.io/badge/PLATFORM-ANDROID-22C55E?style=for-the-badge\&labelColor=09090F)" />
-&#x20; \<img src="[https://img.shields.io/badge/ARCHITECTURE-FULL_STACK-A78BFA?style=for-the-badge&labelColor=09090F](https://img.shields.io/badge/ARCHITECTURE-FULL_STACK-A78BFA?style=for-the-badge\&labelColor=09090F)" />
+&#x20; \<b>FULL-STACK MOBILE APPLICATION\</b>
+&#x20; \<br/>
+&#x20; ⚡ React Native \&nbsp; | \&nbsp; Expo SDK 58 \&nbsp; | \&nbsp; TypeScript
+&#x20; \<br/>
+&#x20; 🛠️ Node.js \&nbsp; | \&nbsp; Express.js \&nbsp; | \&nbsp; PostgreSQL
 \</p>
 
 \<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/React_Native-0.88-61DAFB?style=flat-square&logo=react&logoColor=white](https://img.shields.io/badge/React_Native-0.88-61DAFB?style=flat-square\&logo=react\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Expo-SDK_58-000020?style=flat-square&logo=expo](https://img.shields.io/badge/Expo-SDK_58-000020?style=flat-square\&logo=expo)" />
-&#x20; \<img src="[https://img.shields.io/badge/TypeScript-6-3178C6?style=flat-square&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-6-3178C6?style=flat-square\&logo=typescript\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Node.js-22-339933?style=flat-square&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-22-339933?style=flat-square\&logo=nodedotjs\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Express.js-5-FFFFFF?style=flat-square&logo=express&logoColor=black](https://img.shields.io/badge/Express.js-5-FFFFFF?style=flat-square\&logo=express\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=flat-square&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=flat-square\&logo=postgresql\&logoColor=white)" />
+&#x20; \<b>PROJECT STATUS:\</b> ACTIVE DEVELOPMENT
+&#x20; \<br/>
+&#x20; \<b>ARCHITECTURE:\</b> CLIENT–SERVER
+&#x20; \<br/>
+&#x20; \<b>PLATFORM:\</b> ANDROID
 \</p>
 
 ---
 
-## ✦ About Insteva
+## ✦ 01. ABOUT THE PROJECT
 
 **Insteva** is a modern, full-stack institute management application engineered to simplify academic administration and institutional operations.
 
@@ -29,28 +36,40 @@ Designed around a centralized digital workspace, Insteva brings student administ
 
 The application combines a React Native mobile frontend, a RESTful Node.js backend and a PostgreSQL relational database to deliver a structured, maintainable and extensible software solution.
 
-> **One platform. Connected workflows. Smarter institutions.**
+> **One Platform. Connected Workflows. Smarter Institutions.**
 
-## ✦ What Makes Insteva Different?
+### Project Vision
 
-| Capability               | Description                                                   |
-| :----------------------- | :------------------------------------------------------------ |
-| 🔐 Secure Authentication | JWT authentication, password hashing and protected endpoints  |
-| 🎓 Student Management    | Centralized student records with CRUD operations              |
-| 👨‍🏫 Teacher Management | Teacher account creation and status administration            |
-| 📅 Attendance Tracking   | Date-wise attendance with multiple status options             |
-| 💳 Fee Management        | Fee assignments, payment records and outstanding balances     |
-| 📊 Analytics             | Institute-level statistics and reporting                      |
-| 🏢 Multi-Tenant Design   | Institute-scoped records and application-level data isolation |
-| 📱 Mobile-First UI       | Responsive React Native interface with a premium dark theme   |
+To simplify educational administration through technology, automation and centralized information management.
+
+### Core Objectives
+
+- Digitize institutional administration.
+- Centralize student and teacher information.
+- Simplify daily attendance operations.
+- Maintain structured financial records.
+- Provide data-driven institutional insights.
+- Implement secure authentication and authorization.
+- Build a scalable foundation for future enhancements.
 
 ---
 
-## ✦ Application Modules
+## ✦ 02. CORE FEATURES
+
+| Module            | Capabilities                                                          |
+| :---------------- | :-------------------------------------------------------------------- |
+| 🔐 Authentication | Institute registration, login, JWT authentication and secure sessions |
+| 🎓 Students       | Complete student CRUD operations and status management                |
+| 👨‍🏫 Teachers    | Teacher account creation and activation management                    |
+| 📅 Attendance     | Daily attendance with Present, Absent, Late and Leave statuses        |
+| 💳 Fees           | Fee assignments, payment recording and outstanding balance tracking   |
+| 📊 Reports        | Student, attendance and financial analytics                           |
+| 🏠 Dashboard      | Centralized institutional statistics and navigation                   |
+| 🏢 Multi-Tenant   | Institute-scoped records and application-level data isolation         |
 
 ### 01 / Dashboard
 
-A centralized operational overview designed to provide quick access to important institutional information.
+A centralized operational overview providing quick access to institutional information.
 
 - Total student statistics.
 - Active and inactive student metrics.
@@ -60,7 +79,7 @@ A centralized operational overview designed to provide quick access to important
 
 ### 02 / Student Management
 
-A structured student administration module implementing CRUD operations.
+A structured student administration module implementing CRUD functionality.
 
 - Create student records.
 - Retrieve student information.
@@ -113,51 +132,60 @@ A reporting module powered by PostgreSQL aggregation queries.
 - Date-range filtering.
 - Daily attendance trends.
 
-### 07 / Authentication & User Profile
-
-A protected authentication workflow.
-
-- Institute registration.
-- Institute-specific login.
-- JWT access tokens.
-- Persistent mobile sessions.
-- Authenticated user retrieval.
-- Secure token storage.
-- Role-based access control.
-
 ---
 
-## ✦ Technology Stack
+## ✦ 03. TECHNOLOGY STACK
 
 \<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,ts,nodejs,express,postgres,git,github,vscode](https://skillicons.dev/icons?i=react,ts,nodejs,express,postgres,git,github,vscode)" alt="Technology stack icons" />
+&#x20; \<b>FRONTEND\</b>
+&#x20; \<br/>
+&#x20; React Native · Expo SDK 58 · Expo Router · TypeScript
 \</p>
 
-| Layer                | Technology                       |
-| :------------------- | :------------------------------- |
-| Mobile Framework     | React Native                     |
-| Development Platform | Expo SDK 58                      |
-| Navigation           | Expo Router                      |
-| Language             | TypeScript                       |
-| State Management     | React Hooks & Context API        |
-| Secure Storage       | Expo SecureStore                 |
-| Web Storage          | AsyncStorage                     |
-| Runtime              | Node.js                          |
-| Backend Framework    | Express.js 5                     |
-| API Architecture     | RESTful APIs                     |
-| Database             | PostgreSQL                       |
-| Database Driver      | node-postgres (`pg`)             |
-| Authentication       | JSON Web Token                   |
-| Password Hashing     | bcryptjs                         |
-| Validation           | Zod                              |
-| Security             | Helmet, CORS, Express Rate Limit |
-| Logging              | Morgan                           |
+\<p align="center">
+&#x20; \<b>BACKEND\</b>
+&#x20; \<br/>
+&#x20; Node.js · Express.js 5 · RESTful APIs
+\</p>
+
+\<p align="center">
+&#x20; \<b>DATABASE\</b>
+&#x20; \<br/>
+&#x20; PostgreSQL · node-postgres (pg) · SQL Migrations
+\</p>
+
+\<p align="center">
+&#x20; \<b>SECURITY & VALIDATION\</b>
+&#x20; \<br/>
+&#x20; JWT · bcryptjs · Zod · Helmet · CORS
+\</p>
+
+| Layer                | Technology                |
+| :------------------- | :------------------------ |
+| Mobile Framework     | React Native              |
+| Development Platform | Expo SDK 58               |
+| Navigation           | Expo Router               |
+| Programming Language | TypeScript                |
+| State Management     | React Hooks & Context API |
+| Native Token Storage | Expo SecureStore          |
+| Web Storage          | AsyncStorage              |
+| Runtime              | Node.js                   |
+| Backend Framework    | Express.js 5              |
+| API Architecture     | RESTful APIs              |
+| Database             | PostgreSQL                |
+| Database Driver      | node-postgres             |
+| Authentication       | JSON Web Token            |
+| Password Hashing     | bcryptjs                  |
+| Request Validation   | Zod                       |
+| Security Middleware  | Helmet, CORS              |
+| API Rate Limiting    | express-rate-limit        |
+| Logging              | Morgan                    |
 
 ---
 
-## ✦ System Architecture
+## ✦ 04. SYSTEM ARCHITECTURE
 
-Insteva follows a layered client-server architecture with a modular backend and institute-scoped data access.
+Insteva follows a layered client-server architecture with modular backend components and institute-scoped data access.
 
 ```mermaid
 flowchart TB
@@ -197,18 +225,35 @@ flowchart TB
     L --> M
 ```
 
-### Engineering Principles
+### Architectural Principles
 
-- **Separation of Concerns:** Presentation, API communication, validation and business logic are maintained in distinct layers.
-- **Modular Architecture:** Controllers, routes, middleware and services are organized by responsibility.
-- **RESTful Design:** Resource-oriented endpoints use standard HTTP methods.
-- **Multi-Tenant Isolation:** Authenticated institute context scopes backend data queries.
-- **Transactional Integrity:** Critical multi-step operations use database transactions.
-- **Schema Evolution:** Versioned SQL migrations manage database changes.
+**Separation of Concerns**
+
+Presentation, API communication, validation and business logic are organized into distinct layers.
+
+**Modular Architecture**
+
+Controllers, routes, middleware and services are organized according to their responsibilities.
+
+**RESTful Design**
+
+Resource-oriented API endpoints use standard HTTP methods and structured JSON responses.
+
+**Multi-Tenant Data Isolation**
+
+Authenticated institute context scopes backend queries to the appropriate institutional records.
+
+**Transactional Integrity**
+
+Critical multi-step database operations use transactions to maintain consistency.
+
+**Schema Evolution**
+
+Versioned SQL migrations manage database changes in a controlled manner.
 
 ---
 
-## ✦ Project Structure
+## ✦ 05. PROJECT STRUCTURE
 
 ```text
 Insteva/
@@ -272,23 +317,23 @@ Insteva/
 
 ---
 
-## ✦ Database Design
+## ✦ 06. DATABASE ARCHITECTURE
 
-PostgreSQL provides the persistent relational data layer.
+PostgreSQL is used as the primary relational data store.
 
-### Core Entities
+### Core Database Entities
 
-| Table                | Purpose                                   |
+| Table                | Responsibility                            |
 | :------------------- | :---------------------------------------- |
 | `institutes`         | Institute identity and tenant information |
 | `users`              | User authentication and profile data      |
 | `roles`              | Application role definitions              |
 | `user_roles`         | User-role relationships                   |
 | `students`           | Student master records                    |
-| `attendance_records` | Daily attendance data                     |
+| `attendance_records` | Daily attendance information              |
 | `fee_items`          | Student fee assignments                   |
 | `fee_payments`       | Payment records                           |
-| `schema_migrations`  | Migration execution history               |
+| `schema_migrations`  | Database migration history                |
 
 ### Database Migrations
 
@@ -298,7 +343,7 @@ PostgreSQL provides the persistent relational data layer.
 003_fee_management
 ```
 
-**Data integrity practices:**
+### Data Integrity Practices
 
 - Primary and foreign key constraints.
 - Parameterized SQL queries.
@@ -309,15 +354,15 @@ PostgreSQL provides the persistent relational data layer.
 
 ---
 
-## ✦ REST API Reference
+## ✦ 07. REST API REFERENCE
 
-**API Base URL**
+**Base API Endpoint**
 
 ```text
 http://localhost:5000/api
 ```
 
-### Authentication Endpoints
+### Authentication
 
 | Method | Endpoint         | Description           |
 | :----- | :--------------- | :-------------------- |
@@ -325,25 +370,25 @@ http://localhost:5000/api
 | POST   | `/auth/login`    | Authenticate user     |
 | GET    | `/auth/me`       | Retrieve current user |
 
-### Student Endpoints
+### Students
 
-| Method | Endpoint          | Description                 |
-| :----- | :---------------- | :-------------------------- |
-| GET    | `/students`       | List students               |
-| POST   | `/students`       | Create student              |
-| GET    | `/students/:id`   | Retrieve student            |
-| PATCH  | `/students/:id`   | Update student              |
-| DELETE | `/students/:id`   | Delete student              |
-| GET    | `/students/stats` | Retrieve student statistics |
+| Method | Endpoint          | Description        |
+| :----- | :---------------- | :----------------- |
+| GET    | `/students`       | List students      |
+| POST   | `/students`       | Create student     |
+| GET    | `/students/:id`   | Retrieve student   |
+| PATCH  | `/students/:id`   | Update student     |
+| DELETE | `/students/:id`   | Delete student     |
+| GET    | `/students/stats` | Student statistics |
 
-### Attendance Endpoints
+### Attendance
 
-| Method | Endpoint                      | Description                |
-| :----- | :---------------------------- | :------------------------- |
-| GET    | `/attendance?date=YYYY-MM-DD` | Retrieve attendance roster |
-| POST   | `/attendance`                 | Submit attendance records  |
+| Method | Endpoint                      | Description               |
+| :----- | :---------------------------- | :------------------------ |
+| GET    | `/attendance?date=YYYY-MM-DD` | Daily attendance roster   |
+| POST   | `/attendance`                 | Submit attendance records |
 
-### Fee Endpoints
+### Fees
 
 | Method | Endpoint             | Description          |
 | :----- | :------------------- | :------------------- |
@@ -351,7 +396,7 @@ http://localhost:5000/api
 | POST   | `/fees`              | Assign fee           |
 | POST   | `/fees/:id/payments` | Record payment       |
 
-### Teacher Endpoints
+### Teachers
 
 | Method | Endpoint               | Description           |
 | :----- | :--------------------- | :-------------------- |
@@ -359,47 +404,54 @@ http://localhost:5000/api
 | POST   | `/teachers`            | Create teacher        |
 | PATCH  | `/teachers/:id/status` | Update teacher status |
 
-### Reporting Endpoints
+### Reports
 
-| Method | Endpoint                                          | Description                      |
-| :----- | :------------------------------------------------ | :------------------------------- |
-| GET    | `/reports/overview?from=YYYY-MM-DD&to=YYYY-MM-DD` | Retrieve institutional analytics |
+| Method | Endpoint                                          | Description             |
+| :----- | :------------------------------------------------ | :---------------------- |
+| GET    | `/reports/overview?from=YYYY-MM-DD&to=YYYY-MM-DD` | Institutional analytics |
+
+### Health Check
+
+```http
+GET /api/health
+```
 
 ---
 
-## ✦ Getting Started
+## ✦ 08. GETTING STARTED
 
 ### Prerequisites
 
-Make sure the following tools are installed:
+Install the following development tools:
 
-- Node.js 22 or compatible supported version
-- npm
-- PostgreSQL
-- Git
-- Visual Studio Code
-- Android emulator or compatible Android device
+- Node.js 22 or compatible supported version.
+- npm.
+- PostgreSQL.
+- Git.
+- Visual Studio Code.
+- Android emulator or compatible Android device.
 
-### 1. Clone the Repository
+### Step 1 — Clone the Repository
+
+Clone the repository using GitHub's Clone option, then open the project directory in your terminal.
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
 cd StudentManagementApp
 ```
 
-### 2. Install Mobile Dependencies
+### Step 2 — Install Mobile Dependencies
 
 ```bash
 npm install
 ```
 
-### 3. Create PostgreSQL Database
+### Step 3 — Create PostgreSQL Database
 
 ```sql
 CREATE DATABASE insteva_db;
 ```
 
-### 4. Configure Backend Environment
+### Step 4 — Configure Backend Environment
 
 Create `backend/.env`:
 
@@ -416,20 +468,20 @@ CORS_ORIGINS=http://localhost:8081
 
 Replace the sample credentials with your local configuration.
 
-### 5. Install Backend Dependencies
+### Step 5 — Install Backend Dependencies
 
 ```bash
 cd backend
 npm install
 ```
 
-### 6. Execute Database Migrations
+### Step 6 — Execute Database Migrations
 
 ```bash
 npm run migrate
 ```
 
-### 7. Start the Backend
+### Step 7 — Start Backend Server
 
 ```bash
 npm run dev
@@ -441,13 +493,7 @@ Backend development server:
 http://localhost:5000
 ```
 
-Health endpoint:
-
-```text
-http://localhost:5000/api/health
-```
-
-### 8. Configure Mobile API URL
+### Step 8 — Configure Mobile API URL
 
 Create the project-root `.env` file:
 
@@ -457,7 +503,7 @@ EXPO_PUBLIC_API_URL=http://YOUR_LAPTOP_LAN_IP:5000/api
 
 For a physical Android device, use the laptop's current LAN IPv4 address instead of `localhost`.
 
-### 9. Start Expo
+### Step 9 — Start Expo
 
 Open a second terminal in the project root:
 
@@ -467,10 +513,9 @@ npx expo start --clear
 
 ---
 
-## ✦ Development Toolkit
+## ✦ 09. DEVELOPMENT TOOLKIT
 
-\<details>
-\<summary>\<b>📱 Mobile Application Commands\</b>\</summary>
+\<details> \<summary>\<b>📱 MOBILE APPLICATION COMMANDS\</b>\</summary>
 
 ```bash
 # Start Expo development server
@@ -488,8 +533,7 @@ npm install
 
 \</details>
 
-\<details>
-\<summary>\<b>⚙️ Backend Commands\</b>\</summary>
+\<details> \<summary>\<b>⚙️ BACKEND COMMANDS\</b>\</summary>
 
 ```bash
 # Start development server
@@ -507,8 +551,7 @@ npm install
 
 \</details>
 
-\<details>
-\<summary>\<b>🔀 Git Workflow\</b>\</summary>
+\<details> \<summary>\<b>🔀 GIT WORKFLOW\</b>\</summary>
 
 ```bash
 # Inspect working tree
@@ -531,7 +574,7 @@ git push origin main
 
 ---
 
-## ✦ Authentication & Security
+## ✦ 10. AUTHENTICATION & SECURITY
 
 Insteva implements a layered security approach.
 
@@ -548,39 +591,47 @@ Insteva implements a layered security approach.
 | Database Safety          | Parameterized queries                |
 | Tenant Isolation         | Institute-scoped application queries |
 
-Protected requests include:
+### Protected API Requests
 
 ```http
 Authorization: Bearer <ACCESS_TOKEN>
 ```
 
-Secrets, database credentials and signing keys must remain in environment configuration and must never be committed to source control.
+### Security Practices
+
+- Passwords are hashed before database persistence.
+- JWT tokens are signed and verified by the backend.
+- Protected endpoints require valid authentication.
+- Authorization middleware checks assigned roles.
+- Request payloads are validated server-side.
+- Sensitive configuration remains in environment files.
+- Database operations use parameterized queries.
 
 ---
 
-## ✦ Android APK Build
+## ✦ 11. ANDROID APK BUILD
 
 Insteva uses Expo Application Services for Android builds.
 
-Install EAS CLI:
+### Install EAS CLI
 
 ```bash
 npm install -g eas-cli
 ```
 
-Authenticate:
+### Authenticate
 
 ```bash
 eas login
 ```
 
-Configure EAS:
+### Configure Build System
 
 ```bash
 eas build:configure
 ```
 
-Example `eas.json` configuration for a preview APK:
+### Configure `eas.json`
 
 ```json
 {
@@ -595,26 +646,28 @@ Example `eas.json` configuration for a preview APK:
 }
 ```
 
-Start the APK build:
+### Generate Android APK
 
 ```bash
 eas build --platform android --profile preview
 ```
 
+The configured preview profile produces an APK suitable for internal distribution and installation on compatible Android devices.
+
 ---
 
-## ✦ Engineering Highlights
+## ✦ 12. ENGINEERING HIGHLIGHTS
 
 This project demonstrates practical implementation of:
 
 - Full-stack mobile application development.
+- Type-safe programming with TypeScript.
 - RESTful backend engineering.
-- Type-safe application development.
-- Authentication and authorization.
+- JWT authentication and authorization.
 - Relational database design.
 - SQL transactions and data integrity.
-- Multi-tenant application architecture.
-- Modular Express.js backend development.
+- Multi-tenant application design.
+- Modular Express.js architecture.
 - API integration and error handling.
 - Version-controlled database migrations.
 - Institute-level reporting and analytics.
@@ -622,9 +675,9 @@ This project demonstrates practical implementation of:
 
 ---
 
-## ✦ Roadmap
+## ✦ 13. DEVELOPMENT ROADMAP
 
-The following are potential future enhancements.
+Potential future enhancements:
 
 - [ ] Push notifications and reminders.
 - [ ] Student and parent portals.
@@ -632,36 +685,49 @@ The following are potential future enhancements.
 - [ ] PDF report generation.
 - [ ] Live payment gateway integration.
 - [ ] Profile image and document uploads.
-- [ ] Automated testing and CI/CD.
+- [ ] Automated testing and CI/CD pipelines.
 - [ ] Production monitoring and deployment.
 
 ---
 
-## ✦ Project Information
+## ✦ 14. PROJECT INFORMATION
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Status-Active_Development-8B5CF6?style=for-the-badge](https://img.shields.io/badge/Status-Active_Development-8B5CF6?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Focus-Institute_Management-A78BFA?style=for-the-badge](https://img.shields.io/badge/Focus-Institute_Management-A78BFA?style=for-the-badge)" /> \</p>
-
-**Project:** Insteva
-**Category:** Full-Stack Mobile Application
-**Frontend:** React Native + Expo + TypeScript
-**Backend:** Node.js + Express.js
-**Database:** PostgreSQL
-**Development Status:** Active Development
-
----
-
-## ✦ Author
-
-\<p align="center">   \<b>MAHARSHI PATEL\</b>\<br/>   Full-Stack Developer | React Native Developer | Software Engineering Enthusiast \</p>
-
-\<p align="center">   \<a href="[https://github.com/maharshijpatelcg-work](https://github.com/maharshijpatelcg-work)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/maharshi-patel-1b08b0395/](https://www.linkedin.com/in/maharshi-patel-1b08b0395/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+| Attribute    | Details                            |
+| :----------- | :--------------------------------- |
+| Project Name | Insteva                            |
+| Category     | Full-Stack Mobile Application      |
+| Frontend     | React Native + Expo + TypeScript   |
+| Backend      | Node.js + Express.js               |
+| Database     | PostgreSQL                         |
+| Architecture | Layered Client-Server Architecture |
+| Platform     | Android                            |
+| Status       | Active Development                 |
 
 ---
+
+## ✦ 15. AUTHOR
 
 \<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Built+with+passion.;Engineered+with+purpose.;Smarter+Institutions.+Better+Experiences](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=18\&duration=2800\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=650\&lines=Built+with+passion.;Engineered+with+purpose.;Smarter+Institutions.+Better+Experiences)." alt="Insteva closing animation" />
+&#x20; \<b>MAHARSHI PATEL\</b>
+&#x20; \<br/>
+&#x20; Full-Stack Developer
+&#x20; \<br/>
+&#x20; React Native Developer
+&#x20; \<br/>
+&#x20; Software Engineering Enthusiast
 \</p>
 
+---
+
 \<p align="center">
-&#x20; \*\*INSTEVA\*\* — Empowering modern institutional management through technology.
+&#x20; \<b>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\</b>
+&#x20; \<br/>
+&#x20; \<b>💜 I N S T E V A 💜\</b>
+&#x20; \<br/>
+&#x20; \<i>Smarter Institutions. Better Experiences.\</i>
+&#x20; \<br/>
+&#x20; \<b>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\</b>
+&#x20; \<br/>
+&#x20; \<br/>
+&#x20; Built with passion. Engineered with purpose.
 \</p>
