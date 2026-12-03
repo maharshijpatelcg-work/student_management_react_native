@@ -1,0 +1,263 @@
+import { GestureHandlerRootView } from 'react-native-gesture-handler';
+import 'react-native-reanimated';
+
+import MaterialIcons from '@expo/vector-icons/MaterialIcons';
+import {
+  DrawerContentScrollView,
+  DrawerItem,
+  type DrawerContentComponentProps,
+} from '@react-navigation/drawer';
+import { Drawer } from 'expo-router/drawer';
+import { DarkTheme, ThemeProvider } from '@react-navigation/native';
+import { router, usePathname } from 'expo-router';
+import { StatusBar } from 'expo-status-bar';
+import { StyleSheet, Text, View } from 'react-native';
+
+import { AppTheme } from '@/constants/theme';
+
+export const unstable_settings = {
+  anchor: '(tabs)',
+};
+
+type DrawerRoute = {
+  label: string;
+  icon: keyof typeof MaterialIcons.glyphMap;
+  href: '/' | '/students' | '/api' | '/profile';
+};
+
+const drawerRoutes: DrawerRoute[] = [
+  { label: 'Dashboard', icon: 'dashboard', href: '/' },
+  { label: 'Students', icon: 'groups', href: '/students' },
+  { label: 'API Center', icon: 'cloud-download', href: '/api' },
+  { label: 'My Profile', icon: 'person', href: '/profile' },
+];
+
+const navigationTheme = {
+  ...DarkTheme,
+  colors: {
+    ...DarkTheme.colors,
+    primary: AppTheme.colors.primary,
+    background: AppTheme.colors.background,
+    card: AppTheme.colors.surface,
+    text: AppTheme.colors.textPrimary,
+    border: AppTheme.colors.border,
+    notification: AppTheme.colors.danger,
+  },
+};
+
+function AppDrawerContent(props: DrawerContentComponentProps) {
+  const pathname = usePathname();
+
+  const openRoute = (href: DrawerRoute['href']) => {
+    props.navigation.closeDrawer();
+    router.push(href);
+  };
+
+  return (
+    <DrawerContentScrollView
+      {...props}
+      contentContainerStyle={styles.drawerContent}
+      showsVerticalScrollIndicator={false}
+    >
+      <View style={styles.drawerHeader}>
+        <View style={styles.logoContainer}>
+          <MaterialIcons name="school" size={29} color="#FFFFFF" />
+        </View>
+
+        <Text style={styles.drawerTitle}>Insteva</Text>
+        <Text style={styles.drawerSubtitle}>
+          SMARTER INSTITUTIONS. BETTER EXPERIENCES.
+        </Text>
+      </View>
+
+      <Text style={styles.sectionLabel}>WORKSPACE</Text>
+
+      {drawerRoutes.map((route) => {
+        const focused =
+          pathname === route.href ||
+          (route.href === '/' && pathname === '/index');
+
+        return (
+          <DrawerItem
+            key={route.href}
+            label={route.label}
+            focused={focused}
+            onPress={() => openRoute(route.href)}
+            activeTintColor={AppTheme.colors.primaryLight}
+            inactiveTintColor={AppTheme.colors.textSecondary}
+            activeBackgroundColor="#292044"
+            labelStyle={styles.drawerLabel}
+            style={styles.drawerItem}
+            icon={({ color, size }) => (
+              <MaterialIcons name={route.icon} size={size} color={color} />
+            )}
+          />
+        );
+      })}
+
+      <View style={styles.drawerFooter}>
+        <View style={styles.footerIcon}>
+          <MaterialIcons
+            name="verified-user"
+            size={18}
+            color={AppTheme.colors.success}
+          />
+        </View>
+
+        <View>
+          <Text style={styles.footerTitle}>Insteva Workspace</Text>
+          <Text style={styles.footerText}>Version 1.0.0</Text>
+        </View>
+      </View>
+    </DrawerContentScrollView>
+  );
+}
+
+export default function RootLayout() {
+  return (
+    <GestureHandlerRootView style={styles.root}>
+      <ThemeProvider value={navigationTheme}>
+        <Drawer
+          drawerContent={(props) => <AppDrawerContent {...props} />}
+          screenOptions={{
+            headerStyle: {
+              backgroundColor: AppTheme.colors.background,
+            },
+            headerTintColor: AppTheme.colors.textPrimary,
+            headerTitleStyle: {
+              fontSize: 17,
+              fontWeight: '800',
+            },
+            headerShadowVisible: false,
+            headerTitleAlign: 'left',
+
+            drawerStyle: {
+              backgroundColor: AppTheme.colors.backgroundElevated,
+              width: 300,
+              borderRightWidth: 1,
+              borderRightColor: AppTheme.colors.border,
+            },
+            drawerActiveTintColor: AppTheme.colors.primaryLight,
+            drawerInactiveTintColor: AppTheme.colors.textSecondary,
+            drawerActiveBackgroundColor: '#292044',
+            drawerLabelStyle: {
+              fontSize: 14,
+              fontWeight: '600',
+              marginLeft: -12,
+            },
+            drawerType: 'front',
+            overlayColor: 'rgba(0,0,0,0.7)',
+
+            sceneStyle: {
+              backgroundColor: AppTheme.colors.background,
+            },
+          }}
+        >
+          <Drawer.Screen
+            name="(tabs)"
+            options={{
+              drawerLabel: 'Dashboard',
+              title: 'Insteva',
+            }}
+          />
+
+          <Drawer.Screen
+            name="profile"
+            options={{
+              drawerLabel: 'My Profile',
+              title: 'My Profile',
+            }}
+          />
+        </Drawer>
+
+        <StatusBar style="light" />
+      </ThemeProvider>
+    </GestureHandlerRootView>
+  );
+}
+
+const styles = StyleSheet.create({
+  root: {
+    flex: 1,
+    backgroundColor: AppTheme.colors.background,
+  },
+  drawerContent: {
+    flexGrow: 1,
+    paddingTop: 0,
+  },
+  drawerHeader: {
+    paddingHorizontal: 21,
+    paddingTop: 34,
+    paddingBottom: 27,
+    borderBottomWidth: 1,
+    borderBottomColor: AppTheme.colors.border,
+    marginBottom: 23,
+  },
+  logoContainer: {
+    width: 55,
+    height: 55,
+    borderRadius: 17,
+    backgroundColor: AppTheme.colors.primary,
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginBottom: 17,
+  },
+  drawerTitle: {
+    color: AppTheme.colors.textPrimary,
+    fontSize: 25,
+    fontWeight: '900',
+    letterSpacing: 0.3,
+  },
+  drawerSubtitle: {
+    color: AppTheme.colors.primaryLight,
+    fontSize: 9,
+    fontWeight: '800',
+    letterSpacing: 1,
+    marginTop: 7,
+  },
+  sectionLabel: {
+    color: AppTheme.colors.textMuted,
+    fontSize: 10,
+    fontWeight: '800',
+    letterSpacing: 1.6,
+    marginLeft: 20,
+    marginBottom: 9,
+  },
+  drawerItem: {
+    borderRadius: 13,
+    marginHorizontal: 12,
+    marginVertical: 4,
+  },
+  drawerLabel: {
+    fontSize: 14,
+    fontWeight: '600',
+  },
+  drawerFooter: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 12,
+    marginTop: 'auto',
+    marginHorizontal: 17,
+    paddingVertical: 20,
+    borderTopWidth: 1,
+    borderTopColor: AppTheme.colors.border,
+  },
+  footerIcon: {
+    width: 37,
+    height: 37,
+    backgroundColor: AppTheme.colors.surface,
+    borderRadius: 12,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  footerTitle: {
+    color: AppTheme.colors.textPrimary,
+    fontSize: 12,
+    fontWeight: '700',
+  },
+  footerText: {
+    color: AppTheme.colors.textMuted,
+    fontSize: 10,
+    marginTop: 3,
+  },
+});

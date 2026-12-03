@@ -1,17 +1,26 @@
 {
-  "extends": "expo/tsconfig.base",
-  "compilerOptions": {
-    "strict": true,
-    "paths": {
-      "@/*": [
-        "./*"
-      ]
-    }
-  },
-  "include": [
-    "**/*.ts",
-    "**/*.tsx",
-    ".expo/types/**/*.ts",
-    "expo-env.d.ts"
-  ]
+    "extends":  "expo/tsconfig.base",
+    "compilerOptions":  {
+                            "strict":  true,
+                            "paths":  {
+                                          "@/*":  [
+                                                      "./*"
+                                                  ]
+                                      }
+                        },
+    "include":  [
+                    "**/*.ts",
+                    "**/*.tsx",
+                    ".expo/types/**/*.ts",
+                    "expo-env.d.ts"
+                ],
+    "exclude":  [
+                    "node_modules",
+                    ".expo",
+                    "**/structure-backup-*/**",
+                    "**/frontend-backup-*/**",
+                    "**/*-backup-*/**",
+                    "**/*Backup*/**",
+                    "_removed-app-screens/**"
+                ]
 }

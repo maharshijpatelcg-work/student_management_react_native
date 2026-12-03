@@ -1,0 +1,107 @@
+import { useState } from 'react';
+import { FlatList, Pressable, StyleSheet, Text, View } from 'react-native';
+
+type Student = {
+  id: string;
+  name: string;
+  course: string;
+};
+
+const students: Student[] = [
+  { id: '1', name: 'Aarav Sharma', course: 'React Native' },
+  { id: '2', name: 'Diya Patel', course: 'JavaScript' },
+  { id: '3', name: 'Kabir Mehta', course: 'UI Development' },
+  { id: '4', name: 'Nisha Shah', course: 'Mobile Apps' },
+  { id: '5', name: 'Rohan Desai', course: 'TypeScript' },
+];
+
+export default function StudentsScreen() {
+  const [selectedStudent, setSelectedStudent] = useState<string>('');
+
+  const renderStudent = ({ item }: { item: Student }) => (
+    <View style={styles.studentCard}>
+      <View>
+        <Text style={styles.studentName}>{item.name}</Text>
+        <Text style={styles.course}>{item.course}</Text>
+      </View>
+
+      <Pressable style={styles.selectButton} onPress={() => setSelectedStudent(item.name)}>
+        <Text style={styles.selectButtonText}>Select</Text>
+      </Pressable>
+    </View>
+  );
+
+  return (
+    <View style={styles.container}>
+      <Text style={styles.heading}>Students</Text>
+
+      {selectedStudent ? (
+        <Text style={styles.selectedText}>Selected Student: {selectedStudent}</Text>
+      ) : (
+        <Text style={styles.selectedText}>Select a student from the list.</Text>
+      )}
+
+      <FlatList
+        data={students}
+        keyExtractor={(item) => item.id}
+        renderItem={renderStudent}
+        contentContainerStyle={styles.list}
+      />
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    backgroundColor: '#f8fafc',
+    flex: 1,
+    padding: 20,
+  },
+  heading: {
+    color: '#111827',
+    fontSize: 28,
+    fontWeight: '700',
+    marginBottom: 12,
+  },
+  selectedText: {
+    color: '#0f766e',
+    fontSize: 16,
+    fontWeight: '600',
+    marginBottom: 14,
+  },
+  list: {
+    gap: 12,
+    paddingBottom: 20,
+  },
+  studentCard: {
+    alignItems: 'center',
+    backgroundColor: '#ffffff',
+    borderColor: '#e5e7eb',
+    borderRadius: 8,
+    borderWidth: 1,
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    padding: 16,
+  },
+  studentName: {
+    color: '#111827',
+    fontSize: 17,
+    fontWeight: '700',
+  },
+  course: {
+    color: '#6b7280',
+    fontSize: 14,
+    marginTop: 4,
+  },
+  selectButton: {
+    backgroundColor: '#0a7ea4',
+    borderRadius: 6,
+    paddingHorizontal: 14,
+    paddingVertical: 8,
+  },
+  selectButtonText: {
+    color: '#ffffff',
+    fontSize: 14,
+    fontWeight: '700',
+  },
+});

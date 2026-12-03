@@ -29,7 +29,7 @@ const shortcuts: {
   title: string;
   description: string;
   icon: IconName;
-  href: '/students' | '/api' | '/profile';
+  href: '/students' | '/profile';
 }[] = [
   {
     title: 'Students',
@@ -37,12 +37,7 @@ const shortcuts: {
     icon: 'groups',
     href: '/students',
   },
-  {
-    title: 'API Center',
-    description: 'Explore API integration',
-    icon: 'cloud-sync',
-    href: '/api',
-  },
+
   {
     title: 'My Profile',
     description: 'View your profile',
@@ -137,28 +132,28 @@ export default function HomeScreen() {
   const metrics: MetricItem[] = [
     {
       label: 'Total Students',
-      value: statsError ? '—' : statsLoading && !stats ? '...' : stats ? String(stats.totalStudents) : '—',
+      value: statsError ? 'â€”' : statsLoading && !stats ? '...' : stats ? String(stats.totalStudents) : 'â€”',
       note: statsError ? 'Data unavailable' : 'Across your institute',
       icon: 'groups',
       accent: '#A78BFA',
     },
     {
       label: 'Active Students',
-      value: statsError ? '—' : statsLoading && !stats ? '...' : stats ? String(stats.activeStudents) : '—',
+      value: statsError ? 'â€”' : statsLoading && !stats ? '...' : stats ? String(stats.activeStudents) : 'â€”',
       note: statsError ? 'Data unavailable' : 'Currently active',
       icon: 'verified-user',
       accent: '#22C55E',
     },
     {
       label: 'Inactive Students',
-      value: statsError ? '—' : statsLoading && !stats ? '...' : stats ? String(stats.inactiveStudents) : '—',
+      value: statsError ? 'â€”' : statsLoading && !stats ? '...' : stats ? String(stats.inactiveStudents) : 'â€”',
       note: statsError ? 'Data unavailable' : 'Currently inactive',
       icon: 'person-off',
       accent: '#F59E0B',
     },
     {
       label: 'Attendance',
-      value: '—',
+      value: 'â€”',
       note: 'Attendance module not connected',
       icon: 'fact-check',
       accent: '#38BDF8',

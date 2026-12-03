@@ -1,0 +1,121 @@
+import { GestureHandlerRootView } from 'react-native-gesture-handler';
+import 'react-native-reanimated';
+
+import MaterialIcons from '@expo/vector-icons/MaterialIcons';
+import {
+  DrawerContentScrollView,
+  DrawerItem,
+} from '@react-navigation/drawer';
+import { DarkTheme, DefaultTheme, ThemeProvider } from '@react-navigation/native';
+import { Drawer } from 'expo-router/drawer';
+import { router, usePathname } from 'expo-router';
+import { StatusBar } from 'expo-status-bar';
+import { StyleSheet, Text, View } from 'react-native';
+
+import { useColorScheme } from '@/hooks/use-color-scheme';
+
+export const unstable_settings = {
+  anchor: '(tabs)',
+};
+
+type DrawerRoute = {
+  label: string;
+  icon: keyof typeof MaterialIcons.glyphMap;
+  href: '/' | '/students' | '/api' | '/profile';
+};
+
+const drawerRoutes: DrawerRoute[] = [
+  { label: 'Home', icon: 'home', href: '/' },
+  { label: 'Students', icon: 'groups', href: '/students' },
+  { label: 'API', icon: 'cloud-download', href: '/api' },
+  { label: 'Profile', icon: 'person', href: '/profile' },
+];
+
+function AppDrawerContent(props: any) {
+  const pathname = usePathname();
+
+  const openRoute = (href: DrawerRoute['href']) => {
+    props.navigation.closeDrawer();
+    router.push(href);
+  };
+
+  return (
+    <DrawerContentScrollView {...props} contentContainerStyle={styles.drawerContent}>
+      <View style={styles.drawerHeader}>
+        <Text style={styles.drawerTitle}>Student Management</Text>
+        <Text style={styles.drawerSubtitle}>Manage students and profile data</Text>
+      </View>
+
+      {drawerRoutes.map((route) => (
+        <DrawerItem
+          key={route.href}
+          label={route.label}
+          focused={pathname === route.href || (route.href === '/' && pathname === '/')}
+          onPress={() => openRoute(route.href)}
+          icon={({ color, size }) => (
+            <MaterialIcons name={route.icon} size={size} color={color} />
+          )}
+        />
+      ))}
+    </DrawerContentScrollView>
+  );
+}
+
+export default function RootLayout() {
+  const colorScheme = useColorScheme();
+
+  return (
+    <GestureHandlerRootView style={styles.root}>
+      <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
+        <Drawer
+          drawerContent={(props) => <AppDrawerContent {...props} />}
+          screenOptions={{
+            drawerActiveTintColor: '#0a7ea4',
+            headerTintColor: '#0a7ea4',
+          }}>
+          <Drawer.Screen
+            name="(tabs)"
+            options={{
+              drawerLabel: 'Home',
+              title: 'Student Management',
+            }}
+          />
+          <Drawer.Screen
+            name="profile"
+            options={{
+              drawerLabel: 'Profile',
+              title: 'Profile',
+            }}
+          />
+        </Drawer>
+        <StatusBar style="auto" />
+      </ThemeProvider>
+    </GestureHandlerRootView>
+  );
+}
+
+const styles = StyleSheet.create({
+  root: {
+    flex: 1,
+  },
+  drawerContent: {
+    paddingTop: 0,
+  },
+  drawerHeader: {
+    borderBottomColor: '#e5e7eb',
+    borderBottomWidth: 1,
+    marginBottom: 8,
+    paddingHorizontal: 18,
+    paddingVertical: 20,
+  },
+  drawerTitle: {
+    color: '#111827',
+    fontSize: 20,
+    fontWeight: '700',
+  },
+  drawerSubtitle: {
+    color: '#6b7280',
+    fontSize: 13,
+    marginTop: 4,
+  },
+});

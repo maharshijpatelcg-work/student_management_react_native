@@ -35,7 +35,6 @@ type DrawerRoute = {
 const drawerRoutes: DrawerRoute[] = [
   { label: 'Dashboard', icon: 'dashboard', href: '/' },
   { label: 'Students', icon: 'groups', href: '/students' },
-  { label: 'API Center', icon: 'cloud-download', href: '/api' },
   { label: 'Teachers', icon: 'supervisor-account', href: '/teachers' },
   { label: 'Reports', icon: 'assessment', href: '/reports' },
   { label: 'My Profile', icon: 'person', href: '/profile' },
